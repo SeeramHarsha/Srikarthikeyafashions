@@ -1,0 +1,12 @@
+[
+  { "id": "1", "title": "Traditional Silk Saree", "price": "4999", "category": "sarees", "img": "/images/sample_saree.png", "description": "Beautiful traditional Indian silk saree with elegant draping." },
+  { "id": "2", "title": "Banarasi Silk Saree", "price": "5499", "category": "sarees", "img": "/images/sample_saree.png", "description": "Premium Banarasi silk saree perfect for weddings." },
+  { "id": "3", "title": "Grey Gold Designer Saree", "price": "8499", "category": "designer-sarees", "img": "/images/sample_designer_saree.png", "description": "Stunning modern designer saree with intricate embroidery." },
+  { "id": "4", "title": "Rose Pink Bridal Lehenga", "price": "14999", "category": "lehengas", "img": "/images/sample_lehenga.png", "description": "Magnificent bridal Lehenga with heavy gold block prints and zari work." },
+  { "id": "5", "title": "Lime Floral Bloom Dress", "price": "4299", "category": "dresses", "img": "/images/sample_dress.png", "description": "Beautiful contemporary fusion dress for festive occasions." },
+  { "id": "6", "title": "Evening Designer Dress", "price": "7599", "category": "designer-dresses", "img": "/images/sample_designer_dress.png", "description": "Elegant evening designer dress with intricate details." },
+  { "id": "7", "title": "Premium Silk Night Dress", "price": "1299", "category": "night-dresses", "img": "/images/sample_night_dress.png", "description": "Comfortable and elegant women's silk night dress." },
+  { "id": "8", "title": "Olive Wrap Fusion Kurta Set", "price": "5199", "category": "kurtas", "img": "/images/sample_kurta.png", "description": "Highly detailed premium Indian women's Kurta set." },
+  { "id": "9", "title": "Traditional Roldgold Necklace", "price": "899", "category": "roldgold-jewelry", "img": "/images/sample_roldgold_jewelry.png", "description": "Elegant Roldgold jewelry set, traditional Indian necklace." },
+  { "id": "10", "title": "1-Gram Gold Temple Set", "price": "2599", "category": "1gram-gold", "img": "/images/sample_1gram_gold.png", "description": "Luxurious 1 gram gold necklace set with traditional designs." }
+]

@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log
+.env
+.git
+.gitignore
+Dockerfile
+.dockerignore
+# We need the 'dist' folder, so don't ignore it!
+# We are deploying from the 'server' folder.

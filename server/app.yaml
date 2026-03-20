@@ -1,0 +1,10 @@
+runtime: nodejs20
+entrypoint: node index.js
+env_variables:
+  NODE_ENV: "production"
+  MONGO_URI: "mongodb+srv://Harsha:Harsha@cluster0.e5gmjlk.mongodb.net/karthikeya_fashions?appName=Cluster0"
+  CLOUDINARY_CLOUD_NAME: "dnislprzz"
+  CLOUDINARY_API_KEY: "445441847977366"
+  CLOUDINARY_API_SECRET: "G3n5hJmlByAPdZVA7vXG_2XNvvc"
+  WHATSAPP_NUMBER: "919848159444"
+  VITE_ADMIN_PASSWORD: "admin123"
